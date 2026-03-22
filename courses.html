@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses List</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<style>
+/* Card styles */
+.card img{
+    height:200px;
+    object-fit:cover;
+}
+.card{
+    height:100%;
+}
+
+/* Titles */
+.course-title, h1 {
+    text-align:center;
+    margin:30px 0;
+    font-weight:bold;
+}
+
+/* Footer */
+.foota{
+    background:#020617;
+    padding:20px 10px;
+    color:white;
+    text-align:center;
+    margin-top:40px;
+}
+
+html, body{
+    height:100%;
+}
+body{
+    display:flex;
+    flex-direction:column;
+}
+main{
+    flex:1;
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white" href="#">My Courses</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"> <a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="courses.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+      </ul>
+
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<main class="container my-5">
+    <h1>COURSES THAT WE PROVIDED</h1>
+    <h2 class="course-title">Courses To Attempt</h2>
+
+    <div class="row g-4">
+        <!-- JAVA -->
+        <div class="col-md-4">
+            <div class="card">
+                <img src="java.jpg" class="card-img-top" alt="Java">
+                <div class="card-body">
+                    <h5 class="card-title">JAVA</h5>
+                    <p class="card-text">Java is a Programming Language.</p>
+                    <a href="java.html" class="btn btn-primary">Open Link</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- HTML -->
+        <div class="col-md-4">
+            <div class="card">
+                <img src="html.png" class="card-img-top" alt="HTML">
+                <div class="card-body">
+                    <h5 class="card-title">HTML</h5>
+                    <p class="card-text">HTML is a HyperText Markup Language to design webpages.</p>
+                    <a href="h.html" class="btn btn-primary">Open Link</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="col-md-4">
+            <div class="card">
+                <img src="js.png" class="card-img-top" alt="JavaScript">
+                <div class="card-body">
+                    <h5 class="card-title">JavaScript</h5>
+                    <p class="card-text">A scripting language to build interactive web pages and dynamic user experiences.</p>
+                    <a href="p.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <img src="php.png" class="card-img-top" alt="PHP">
+                <div class="card-body">
+                    <h5 class="card-title">PHP</h5>
+                    <p class="card-text">PHP is a widely used server-side scripting language for web development.</p>
+                    <a href="php.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <img src="django.png" class="card-img-top" alt="Django">
+                <div class="card-body">
+                    <h5 class="card-title">Django</h5>
+                    <p class="card-text">Django is a Python web framework for building secure and scalable applications quickly.</p>
+                    <a href="jango.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <img src="linux.jpg" class="card-img-top" alt="Linux">
+                <div class="card-body">
+                    <h5 class="card-title">Linux</h5>
+                    <p class="card-text">Linux is an open-source operating system widely used in servers and development.</p>
+                    <a href="lin.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <img src="C.png" class="card-img-top" alt="C">
+                <div class="card-body">
+                    <h5 class="card-title">C</h5>
+                    <p class="card-text">C is the foundation of many programming languages.</p>
+                    <a href="c.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <img src="c++.jpg" class="card-img-top" alt="C++">
+                <div class="card-body">
+                    <h5 class="card-title">C++</h5>
+                    <p class="card-text">C++ is a versatile language used for system software, applications, and games.</p>
+                    <a href="c++.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <img src="Databases.png" class="card-img-top" alt="Database">
+                <div class="card-body">
+                    <h5 class="card-title">Database</h5>
+                    <p class="card-text">A database stores and manages data efficiently for easy access and retrieval.</p>
+                    <a href="C1.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+        </div>
+
+    </div> 
+</main>
+
+
+<footer class="foota">
+    <p>Our courses provide practical knowledge and industry-relevant skills. Learn from experienced instructors and gain hands-on experience through projects and real-world examples.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
